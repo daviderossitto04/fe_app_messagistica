@@ -1,6 +1,6 @@
 export type AuthMode = 'login' | 'register'
 
-export type NavItem = 'Chats' | 'Contacts' | 'Calls' | 'Settings'
+export type NavItem = 'Chats' | 'Calls' | 'Settings'
 
 export type DeliveryState = 'sent' | 'delivered' | 'read'
 

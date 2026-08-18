@@ -7,7 +7,6 @@ import {
   Phone,
   Search,
   Settings,
-  UsersRound,
 } from '@lucide/vue'
 import ChatListItem from './ChatListItem.vue'
 import type { ChatPreview, NavItem } from '../data/messaging'
@@ -26,7 +25,7 @@ type ChatFilter = (typeof filters)[number]
 
 const searchTerm = ref('')
 const activeFilter = ref<ChatFilter>('All')
-const navItems: NavItem[] = ['Chats', 'Contacts', 'Calls', 'Settings']
+const navItems: NavItem[] = ['Chats', 'Calls', 'Settings']
 
 const visibleChats = computed(() => {
   const query = searchTerm.value.trim().toLowerCase()
@@ -47,7 +46,6 @@ const visibleChats = computed(() => {
 
 const navIcon = {
   Chats: MessageCircle,
-  Contacts: UsersRound,
   Calls: Phone,
   Settings,
 }
@@ -122,7 +120,7 @@ const navIcon = {
       />
     </div>
 
-    <nav class="grid h-16 shrink-0 grid-cols-4 border-t border-line bg-panel px-2 text-muted">
+    <nav class="grid h-16 shrink-0 grid-cols-3 border-t border-line bg-panel px-2 text-muted">
       <button
         v-for="item in navItems"
         :key="item"
